@@ -1,0 +1,10 @@
+id = "glassclient"
+name = "GlassClient"
+version = "1.0.0"
+description = "Alpine-themed GlassClient HUD, utility modules, profiles, and visual presets ported to Rust for Horizon 26.3 (.hmod)."
+authors = ["GlassClient"]
+license = "MIT"
+side = "client"
+
+[package]
+kind = "mod"
