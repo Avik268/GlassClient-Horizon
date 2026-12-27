@@ -5,6 +5,3 @@ description = "Alpine-themed GlassClient HUD, utility modules, profiles, and vis
 authors = ["GlassClient"]
 license = "MIT"
 side = "client"
-
-[package]
-kind = "mod"
